@@ -1,0 +1,9 @@
+
+{
+  "name": "Smart Helmet Safety System",
+  "description": "A comprehensive IoT-integrated safety platform for motorcyclists, hospitals, ambulances, and police, featuring real-time accident detection and emergency response management.",
+  "requestFramePermissions": [
+    "geolocation",
+    "camera"
+  ]
+}
